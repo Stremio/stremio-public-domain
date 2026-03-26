@@ -1,30 +1,58 @@
 [
-    "tt1254207",
-    {
-        "id": "tt1254207",
-        "imdb_id": "tt1254207",
-        "type": "movie",
-        "poster": "https://live.metahub.space/poster/small/tt1254207/img",
-        "logo": "https://live.metahub.space/logo/medium/tt1254207/img",
-        "background": "https://live.metahub.space/background/medium/tt1254207/img",
-        "name": "Big Buck Bunny",
-        "description": "'Big' Buck wakes up in his rabbit hole, only to be pestered by three critters, Gimera, Frank and Rinky. When Gimera kills a butterfly, Buck decides on a payback Predator-style",
-        "genre": [
-            "Animation",
-            "Short",
-            "Comedy"
-        ],
-        "releaseInfo": "2008",
-        "runtime": "10 min",
-        "trailers": [
-            {
-                "source": "yUQM7H4Swgw",
-                "type": "Trailer"
-            }
-        ],
-        "behaviorHints": {
-            "defaultVideoId": "tt1254207",
-            "hasScheduledVideos": false
-        }
+  "tt1254207",
+  {
+    "id": "tt1254207",
+    "imdb_id": "tt1254207",
+    "type": "movie",
+    "poster": "https://live.metahub.space/poster/small/tt1254207/img",
+    "logo": "https://live.metahub.space/logo/medium/tt1254207/img",
+    "background": "https://live.metahub.space/background/medium/tt1254207/img",
+    "name": "Big Buck Bunny",
+    "description": "'Big' Buck wakes up in his rabbit hole, only to be pestered by three critters, Gimera, Frank and Rinky. When Gimera kills a butterfly, Buck decides on a payback Predator-style",
+    "genre": [
+      "Animation",
+      "Short",
+      "Comedy"
+    ],
+    "releaseInfo": "2008",
+    "runtime": "10 min",
+    "trailers": [
+      {
+        "source": "yUQM7H4Swgw",
+        "type": "Trailer"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt1254207",
+      "hasScheduledVideos": false
     }
+  },
+  "tt0026138",
+  {
+    "id": "tt0026138",
+    "imdb_id": "tt0026138",
+    "type": "movie",
+    "poster": "https://live.metahub.space/poster/small/tt0026138/img",
+    "logo": "https://live.metahub.space/logo/medium/tt0026138/img",
+    "background": "https://live.metahub.space/background/medium/tt0026138/img",
+    "name": "Bride of Frankenstein",
+    "description": "Dr. Frankenstein builds a mate for his monster, but she rejects him, leading to tragic consequences.",
+    "genre": [
+      "Horror",
+      "Science Fiction"
+    ],
+    "releaseInfo": "1935",
+    "runtime": "75 min",
+    "trailers": [
+      {
+        "source": "5xK9r6Lk9Dk",
+        "type": "Trailer"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt0026138",
+      "hasScheduledVideos": false,
+      "archiveStream": "https://archive.org/details/bride_of_frankenstein"
+    }
+  }
 ]
